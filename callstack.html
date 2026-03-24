@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Call Stack Example</title>
+    </head>
+    <body>
+        <script>
+            function one(){
+                document.write("Function One <br>");
+            }
+            function two(){
+                one();
+                document.write("Function Two <br>");
+            }
+            two();
+        </script>
+    </body>
+</html>

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Call Back Example</title>
+    </head>
+    <body>
+        <script>
+            function greet(name,callback){
+                document.write("Hello" + name + "<br>");
+                callback();
+            }
+            function bye(){
+                document.write("Good Bye");
+            }
+            greet(" Siddartha",bye);
+        </script>
+    </body>
+</html>

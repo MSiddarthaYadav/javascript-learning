@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Prototypal Inheritance</title>
+    </head>
+    <body>
+        <script>
+            let animal={eats:true};
+            let dog={barks:true};
+            dog.__proto__=animal;
+            document.write(dog.eats+"<br>");
+            document.write(dog.barks);
+        </script>
+    </body>
+</html>

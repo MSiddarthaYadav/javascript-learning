@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<script>
+
+let jsonData = '{"name":"Siddartha","age":20}';
+
+// JSON → Object
+let obj = JSON.parse(jsonData);
+
+// Object → JSON
+let str = JSON.stringify(obj);
+
+document.write("Name: " + obj.name + "<br>JSON: " + str);
+
+</script>
+
+</body>
+</html>

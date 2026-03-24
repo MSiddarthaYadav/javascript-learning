@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Scope Example</title>
+    </head>
+    <body>
+        <h2>Scope Example</h2>
+        <script>
+
+            //var
+            var a=10;
+            {
+                var a=20;
+            }
+            document.write("var:"+a+"<br>");
+
+            //let
+            let b=30;
+            {
+                let b=40;
+                document.write("let inside:"+b+"<br>");
+            }
+            document.write("let outside:"+b+"<br>");
+
+            //const
+            const c=50;
+            document.write("const:"+c);
+
+        </script>
+    </body>
+</html>

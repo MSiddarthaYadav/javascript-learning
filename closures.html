@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Clousre Example</title>
+    </head>
+    <body>
+        <script>
+            function outer(){
+                let message="Hello";
+                function inner(){
+                    document.write(message);
+                }
+                return inner;
+            }
+            let result=outer();
+            result();
+        </script>
+    </body>
+</html>

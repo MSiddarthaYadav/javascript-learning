@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <input type="text" onkeyup="debounceSearch()">
+        <script>
+            let timer;
+            function debounceSearch(){
+                clearTimeout(timer);
+                    timer=setTimeout(()=>{document.write("Searching....");},1000);
+            }
+        </script>
+    
+</body>
+</html>

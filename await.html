@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<script>
+async function run(){
+  let result = await new Promise(resolve => setTimeout(() => resolve("Done"), 2000));
+  document.write(result);
+}
+run();
+</script>
+
+</body>
+</html>

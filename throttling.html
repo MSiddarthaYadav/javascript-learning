@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<body style="height:2000px">
+
+<p id="output">Scroll the page</p>
+
+<script>
+
+let lastTime = 0;
+
+window.addEventListener("scroll", function(){
+
+let now = Date.now();
+
+if(now - lastTime > 1000){
+
+document.getElementById("output").innerHTML = "Scroll detected";
+
+lastTime = now;
+
+}
+
+});
+
+</script> 
+
+</body>
+</html>

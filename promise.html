@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <script>
+            let p=new Promise(function(resolve,reject){
+                let success=true;
+                if(success){
+                    resolve("Task Completed");
+                } else{
+                    reject("Task Failed");
+                }
+            });
+            p.then(function(result){
+                document.write(result);
+            }).catch(function(error){
+                document.write(error);
+            });
+        </script>
+    </body>
+</html>
+
+

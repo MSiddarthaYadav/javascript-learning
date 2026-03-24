@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h3 id="t">Event Handling</h3>
+        <button onclick="c()">Click</button>
+        <p onmouseover="m()">Mouseover</p>
+        <input onkeydown="k()">
+        <form onsubmit="s()">
+        <button>Submit</button>
+        </form>
+
+        <script>
+            function c(){document.getElementById("t").innerHTML="clicked";}
+            function m(){document.getElementById("t").innerHTML="Mouseover";}
+            function k(){document.getElementById("t").innerHTML="onkeydown";}
+            function s(){document.getElementById("t").innerHTML="Submitted";}
+        </script>
+    </body>
+</html>

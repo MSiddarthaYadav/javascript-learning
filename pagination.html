@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+body{
+font-family:Arial;
+text-align:center;
+}
+
+#items{
+margin:20px;
+}
+
+.box{
+display:inline-block;
+width:40px;
+height:60px;
+border:2px solid black;
+margin:5px;
+line-height:60px;
+}
+
+button{
+padding:6px 10px;
+margin:3px;
+}
+
+.active{
+background:black;
+color:white;
+}
+
+</style>
+</head>
+
+<body>
+
+<h3>Number Pagination with Previous & Next</h3>
+
+<div id="items"></div>
+
+<div id="pagination"></div>
+
+<script>
+
+let data=[];
+for(let i=1;i<=50;i++){
+data.push(i);
+}
+
+let pageSize=10;
+let currentPage=1;
+
+function displayItems(){
+
+let start=(currentPage-1)*pageSize;
+let end=start+pageSize;
+
+let pageItems=data.slice(start,end);
+
+let html="";
+
+pageItems.forEach(function(item){
+html+=`<div class="box">${item}</div>`;
+});
+
+document.getElementById("items").innerHTML=html;
+
+}
+
+function setupPagination(){
+
+let totalPages=Math.ceil(data.length/pageSize);
+
+let buttons="";
+
+buttons+=`<button onclick="prevPage()"><--</button>`;
+
+for(let i=1;i<=totalPages;i++){
+
+buttons+=`<button onclick="goPage(${i})" 
+class="${i===currentPage ? 'active':''}">
+${i}
+</button>`;
+
+}
+
+buttons+=`<button onclick="nextPage()">--></button>`;
+
+document.getElementById("pagination").innerHTML=buttons;
+
+}
+
+function goPage(page){
+currentPage=page;
+displayItems();
+setupPagination();
+}
+
+function prevPage(){
+if(currentPage>1){
+currentPage--;
+displayItems();
+setupPagination();
+}
+}
+
+function nextPage(){
+let totalPages=Math.ceil(data.length/pageSize);
+
+if(currentPage<totalPages){
+currentPage++;
+displayItems();
+setupPagination();
+}
+}
+
+displayItems();
+setupPagination();
+
+</script>
+
+</body>
+</html>

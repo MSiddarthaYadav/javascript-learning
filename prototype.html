@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Prototype and Prototypal Inheritance Example</title>
+    </head>
+    <body>
+        <script>
+            function Person(name){
+                this.name=name;
+            }
+
+            Person.prototype.greet=function(){
+                document.write("Hello,my name is "+this.name+"<br>");
+            };
+            let p1=new Person("Siddartha");
+            let p2=new Person("Srujan");
+
+            p1.greet();
+            p2.greet();
+        </script>
+    </body>
+</html>

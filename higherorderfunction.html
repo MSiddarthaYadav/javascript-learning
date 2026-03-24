@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Higher order function Example</title>
+    </head>
+    <body>
+        <script>
+            function add(a,b){
+                return a+b;
+            }
+            function calculate(x,y,operation){
+                document.write(operation(x,y));
+            }
+            calculate(5,3,add);
+        </script>
+    </body>
+</html>
