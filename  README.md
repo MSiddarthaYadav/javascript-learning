@@ -114,6 +114,6 @@ This repository is created to:
 
 ## 📌 Author
 
-**Siddartha Yadav**
+**M Siddartha Yadav**
 
 ---
